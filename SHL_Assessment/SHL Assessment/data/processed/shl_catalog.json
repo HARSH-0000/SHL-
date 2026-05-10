@@ -1,0 +1,82 @@
+[
+  {
+    "id": "java-8-new",
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "K",
+    "description": "Assesses Java programming knowledge for software development roles.",
+    "duration": "30 minutes",
+    "skills": ["Java", "Programming", "Backend Development"],
+    "keywords": ["java", "developer", "software engineer", "backend", "coding"]
+  },
+  {
+    "id": "python-new",
+    "name": "Python (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "K",
+    "description": "Assesses Python programming concepts and practical software development ability.",
+    "duration": "30 minutes",
+    "skills": ["Python", "Programming", "Software Development"],
+    "keywords": ["python", "developer", "automation", "backend", "coding"]
+  },
+  {
+    "id": "verify-deductive-reasoning",
+    "name": "Verify Interactive - Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "A",
+    "description": "Measures logical reasoning and ability to draw conclusions from rules and information.",
+    "duration": "20 minutes",
+    "skills": ["Deductive Reasoning", "Problem Solving", "Logic"],
+    "keywords": ["cognitive", "reasoning", "analytical", "problem solving", "logic"]
+  },
+  {
+    "id": "verify-numerical-reasoning",
+    "name": "Verify Interactive - Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "A",
+    "description": "Measures ability to interpret numerical data and solve quantitative problems.",
+    "duration": "20 minutes",
+    "skills": ["Numerical Reasoning", "Data Interpretation"],
+    "keywords": ["numerical", "finance", "analyst", "data", "reasoning"]
+  },
+  {
+    "id": "opq32r",
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "P",
+    "description": "Occupational personality questionnaire for workplace behavior, preferences, and role fit.",
+    "duration": "25 minutes",
+    "skills": ["Personality", "Work Style", "Behavioral Fit"],
+    "keywords": ["personality", "culture fit", "leadership", "communication", "stakeholder"]
+  },
+  {
+    "id": "motivation-questionnaire",
+    "name": "Motivation Questionnaire",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "M",
+    "description": "Explores work motivation, drivers, and factors that influence engagement.",
+    "duration": "20 minutes",
+    "skills": ["Motivation", "Engagement", "Work Preferences"],
+    "keywords": ["motivation", "engagement", "fit", "retention"]
+  },
+  {
+    "id": "sales-scenarios",
+    "name": "Sales Scenarios",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "S",
+    "description": "Measures judgment and behavior in realistic sales situations.",
+    "duration": "25 minutes",
+    "skills": ["Sales", "Customer Interaction", "Judgment"],
+    "keywords": ["sales", "customer", "stakeholder", "communication", "commercial"]
+  },
+  {
+    "id": "graduate-8-0",
+    "name": "Graduate 8.0 Job Focused Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "test_type": "J",
+    "description": "Broad assessment for graduate hiring across cognitive and workplace capabilities.",
+    "duration": "45 minutes",
+    "skills": ["Graduate Potential", "Reasoning", "Workplace Behavior"],
+    "keywords": ["graduate", "entry level", "campus", "general ability"]
+  }
+]
